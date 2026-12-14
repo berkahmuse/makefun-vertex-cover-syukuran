@@ -1,5 +1,10 @@
 # Minimum Vertex Cover — fast exact kernel
 
+
+[![make.fun](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)](https://make.fun/c/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/berkahmuse/makefun-vertex-cover-syukuran/rank.svg)](https://make.fun/c/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/berkahmuse/makefun-vertex-cover-syukuran/reward.svg)](https://make.fun/c/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+
 Exact minimum vertex cover sizes for batches of up to 64 graphs with
 N <= 40, for the make.fun bounty
 `u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd`.
