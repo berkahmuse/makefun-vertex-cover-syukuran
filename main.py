@@ -15,10 +15,17 @@ Strategy, per graph:
 """
 import os
 
+# Exact solver: worst case exponential in the component size (NP-hard),
+# but bitmask colouring bounds prune hard at N <= 40; memory is O(N).
+MAX_VERTICES = 40
+
 
 def max_clique_size(n, adj):
     """Maximum clique in the complement of the graph given by adj masks,
     i.e. the size of a maximum independent set of the original graph."""
+    if n <= 1:
+        return n
+    assert n <= MAX_VERTICES, n
     full = (1 << n) - 1
     cadj = [full ^ adj[i] ^ (1 << i) for i in range(n)]
     # Cheap lower bound: greedy cliques grown from the four vertices of
